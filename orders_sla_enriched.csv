@@ -1,0 +1,13 @@
+order_id,order_date,dispatch_date,promised_days,actual_dispatch_days,sla_status,warehouse_hub,category,order_value_inr,stock_status
+O501,2026-02-01,2026-02-02,2,1,On-Time,"Chennai Hub",Electronics,45000,"In Stock"
+O502,2026-02-01,2026-02-05,2,4,"SLA Breached","Bengaluru Hub",Sensors,28000,"Delayed Stock"
+O503,2026-02-02,2026-02-03,2,1,On-Time,"Chennai Hub",Connectors,15000,"In Stock"
+O504,2026-02-03,2026-02-07,3,4,"SLA Breached","Hyderabad Hub",Displays,62000,"Partial Stock"
+O505,2026-02-04,2026-02-05,2,1,On-Time,"Bengaluru Hub",Electronics,51000,"In Stock"
+O506,2026-02-05,2026-02-09,2,4,"SLA Breached","Chennai Hub",Sensors,34000,"Delayed Stock"
+O507,2026-02-06,2026-02-07,2,1,On-Time,"Hyderabad Hub",Connectors,19000,"In Stock"
+O508,2026-02-07,2026-02-11,3,4,"SLA Breached","Bengaluru Hub",Displays,74000,"Delayed Stock"
+O509,2026-02-08,2026-02-09,2,1,On-Time,"Chennai Hub",Electronics,48000,"In Stock"
+O510,2026-02-09,2026-02-12,2,3,"SLA Breached","Hyderabad Hub",Sensors,26000,"Partial Stock"
+O511,2026-02-10,2026-02-11,2,1,On-Time,"Bengaluru Hub",Connectors,22000,"In Stock"
+O512,2026-02-11,2026-02-15,3,4,"SLA Breached","Chennai Hub",Displays,81000,"Delayed Stock"
